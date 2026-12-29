@@ -65,6 +65,6 @@ res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
 res.end(html);
 });
 
-server.listen(3000,'127.0.0.1',()=>{
+server.listen(process.env.PORT || 3000,'0.0.0.0',()=>{
 console.log('SOLO BET is running at http://127.0.0.1:3000');
 });
